@@ -35,7 +35,7 @@
 
 У нас 3 уровня:
 - БД, throws _DbError_
-- DAO, throws _DaoError_
+- DAO, throws _DaoError_ -- это чисто обертка, сама по себе она никакой инфы не несет. лучше обрабатывать **error.getCause()**
 - Service, throws _CustomerRequestError_
 
 На каждом уровне должен быть (в каждом DAO/Service/etc) должен быть:
