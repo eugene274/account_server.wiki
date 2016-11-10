@@ -25,7 +25,7 @@
 
 >  LOG.error(error.getMessage());
 
->  throw new <SomeExtension>;
+>  throw new \<SomeExtension\>;
 
 >}
 
