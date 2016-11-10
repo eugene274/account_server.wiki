@@ -23,8 +23,6 @@
 
 >catch(Exception error){
 
->  LOG.debug(error.getStackTrace());
-
 >  LOG.error(error.getMessage());
 
 >  error.printStackTrace();
