@@ -25,7 +25,7 @@
 
 >  LOG.error(error.getMessage());
 
->  error.printStackTrace();
+>  throw new <SomeExtension>;
 
 >}
 
